@@ -24,12 +24,9 @@ export default function RootLayout({ children }) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col ">
-        <Navigation/>
-        {children}
-        <Footer/>
-
-
+      <body className="min-h-full flex flex-col bg-white ">
+        <Navigation />
+        <main className="grow">{children}</main> <Footer />
       </body>
     </html>
   );
